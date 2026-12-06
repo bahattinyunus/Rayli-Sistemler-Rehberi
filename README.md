@@ -106,3 +106,7 @@ Bu proje topluluk desteği ile büyür. Detaylı bilgi için [CONTRIBUTING.md](C
 ## ⚖️ Lisans
 
 Bu proje [MIT Lisansı](LICENSE) ile korunmaktadır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
